@@ -1457,7 +1457,7 @@ export const products = [
       "Controllable Humidity Range": "RH 30% ~ 95%",
       "Adjustable Humidity Range": "RH 5% ~ 95%",
       "Air Volume": "600 m³/h",
-      "Noise Level": "56 dB(A)",
+      "Noise Level": "35 dB(A)",
       "Refrigerant": "R410A",
       "Diameter of Drainage Pipe": "16 mm",
       "3m Floor Height Applying Area": "80 m²",
