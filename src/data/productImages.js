@@ -45,8 +45,8 @@ export const defaultProductImages = {
   "amf-13hm": ["/products/amf-13hm.png", "/products/amf-13hm (2).png", "/products/amf-13hm.jpeg"],
   "amf-24hm": ["/products/amf-24hm.png"],
   // "amf-p18dac": ["/products/AMF-pdac-18HC(1).png", "/products/AMF-pdac-18HC(2).png", "/products/AMF-pdac-18HC(3).png", "/products/AMF-pdac-18HC(4).png", "/products/AMF-pdac-18HC(5).png", "/products/AMF-pdac-18HC(6).png", "/products/AMF-pdac-18HC(7).png"],
-  "amf-pdac18": ["/products/AMF-pdac-18HC(1).png", "/products/AMF-pdac-18HC(2).png", "/products/AMF-pdac-18HC(3).png", "/products/AMF-pdac-18HC(4).png", "/products/AMF-pdac-18HC(5).png", "/products/AMF-pdac-18HC(6).png", "/products/AMF-pdac-18HC(7).png"],
-  "amf-pdac-18hc": ["/products/AMF-pdac-18HC(1).png", "/products/AMF-pdac-18HC(2).png", "/products/AMF-pdac-18HC(3).png", "/products/AMF-pdac-18HC(4).png", "/products/AMF-pdac-18HC(5).png", "/products/AMF-pdac-18HC(6).png", "/products/AMF-pdac-18HC(7).png"],
+  "amf-pdac18": ["/products/AMF-pdac-18(1).png", "/products/AMF-pdac-18(2).png", "/products/AMF-pdac-18(3).png", "/products/AMF-pdac-18(4).png", "/products/AMF-pdac-18(5).png", "/products/AMF-pdac-18(6).png", "/products/AMF-pdac-18(7).png"],
+  "amf-pdac-18hc": ["/products/AMF-pdac-18(1).png", "/products/AMF-pdac-18HC(2).png", "/products/AMF-pdac-18(3).png", "/products/AMF-pdac-18HC(3).png", "/products/AMF-pdac-18HC(4).png", "/products/AMF-pdac-18HC(5).png", "/products/AMF-pdac-18HC(6).png",],
   "amf-50-dmc": ["/products/AMF-50 DMC.png", "/products/AMF-50 DMC (2).png", "/products/AMF-50 DMC (3).png"],
   "amf-50-dmc-ss": ["/products/amfah-50-dmc-ss(1).png", "/products/amfah-50-dmc-ss(2).png", "/products/amfah-50-dmc-ss(3).png"],
 };
