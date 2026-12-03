@@ -7,6 +7,16 @@ import { Star } from "lucide-react";
 export default function ProductImageGallery({ images, productName, badge, amazonReviews, amazonLink }) {
   const [activeImage, setActiveImage] = useState(images[0] || "/image1.jpg");
 
+  const renderReviewStars = (ratingText) => {
+    const filledCount = Math.min(5, Math.max(0, Math.round(parseFloat(ratingText) || 0)));
+    return Array.from({ length: 5 }, (_, idx) => (
+      <Star
+        key={idx}
+        className={`w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#DE7921] ${idx < filledCount ? "fill-[#DE7921]" : ""}`}
+      />
+    ));
+  };
+
   return (
     <div className="w-full flex flex-col gap-4">
       {/* Top Section: Main Image & Thumbnails */}
@@ -85,11 +95,7 @@ export default function ProductImageGallery({ images, productName, badge, amazon
                 {/* Stars + Rating */}
                 <div className="flex items-center gap-1.5 whitespace-nowrap">
                   <div className="flex items-center text-[#DE7921]">
-                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-[#DE7921] text-[#DE7921]" />
-                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-[#DE7921] text-[#DE7921]" />
-                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-[#DE7921] text-[#DE7921]" />
-                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-[#DE7921] text-[#DE7921]" />
-                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#DE7921]" />
+                    {renderReviewStars(amazonReviews.rating)}
                   </div>
                   <span className="font-bold text-slate-900 text-xs sm:text-sm font-sans ml-0.5">
                     {amazonReviews.rating}
@@ -118,11 +124,7 @@ export default function ProductImageGallery({ images, productName, badge, amazon
               <div className="flex flex-col select-none">
                 <div className="flex items-center gap-1.5 whitespace-nowrap">
                   <div className="flex items-center text-[#DE7921]">
-                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-[#DE7921] text-[#DE7921]" />
-                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-[#DE7921] text-[#DE7921]" />
-                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-[#DE7921] text-[#DE7921]" />
-                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-[#DE7921] text-[#DE7921]" />
-                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#DE7921]" />
+                    {renderReviewStars(amazonReviews.rating)}
                   </div>
                   <span className="font-bold text-slate-900 text-xs sm:text-sm font-sans ml-0.5">
                     {amazonReviews.rating}

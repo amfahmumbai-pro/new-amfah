@@ -7,6 +7,10 @@ export const products = [
     category: "Portable AC",
     categoryId: "portable-ac",
     subtitle: "1.5 Ton Hot & Cold Portable AC with Dehumidifier & Air Purification",
+    amazonReviews: {
+      rating: "5.0 out of 5",
+      totalRatings: "3 global ratings",
+    },
     extraction: "1.5 TON",
     airflow: "460 m³/h",
     coverage: "100-120 Sq feet",
