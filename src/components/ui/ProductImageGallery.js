@@ -5,7 +5,8 @@ import Image from "next/image";
 import { Star } from "lucide-react";
 
 export default function ProductImageGallery({ images, productName, badge, amazonReviews, amazonLink }) {
-  const [activeImage, setActiveImage] = useState(images[0] || "/image1.jpg");
+  const [activeIndex, setActiveIndex] = useState(0);
+  const activeImage = images[activeIndex] || "/image1.jpg";
 
   const renderReviewStars = (ratingText) => {
     const filledCount = Math.min(5, Math.max(0, Math.round(parseFloat(ratingText) || 0)));
@@ -23,7 +24,7 @@ export default function ProductImageGallery({ images, productName, badge, amazon
       <div className="w-full flex flex-col md:flex-row gap-5 items-start">
         {/* Main Large Image Display */}
         <div className="flex-grow aspect-square relative w-full bg-white rounded-2xl p-4 flex items-center justify-center overflow-hidden shadow-xs border border-brand-border/40">
-          {badge && (
+          {badge && activeIndex === 0 && (
             <div className="absolute top-3 left-3 sm:top-4 sm:left-4 z-20 pointer-events-auto select-none">
               <div className="bg-[#0F1111] text-white text-[10px] sm:text-xs font-sans font-bold px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-sm shadow-md flex items-center gap-1 border border-white/10 tracking-wide whitespace-nowrap">
                 <span>{badge}</span>
@@ -47,8 +48,8 @@ export default function ProductImageGallery({ images, productName, badge, amazon
             {images.map((img, idx) => (
               <button
                 key={idx}
-                onClick={() => setActiveImage(img)}
-                className={`relative aspect-square w-16 md:w-20 bg-brand-gray-light/35 border-2 rounded-xl overflow-hidden p-1.5 flex items-center justify-center cursor-pointer transition-all duration-300 hover:border-brand-blue/60 shrink-0 ${activeImage === img
+                onClick={() => setActiveIndex(idx)}
+                className={`relative aspect-square w-16 md:w-20 bg-brand-gray-light/35 border-2 rounded-xl overflow-hidden p-1.5 flex items-center justify-center cursor-pointer transition-all duration-300 hover:border-brand-blue/60 shrink-0 ${activeIndex === idx
                   ? "border-brand-blue ring-2 ring-brand-blue/15 shadow-xs"
                   : "border-brand-border/60 hover:bg-white"
                   }`}
