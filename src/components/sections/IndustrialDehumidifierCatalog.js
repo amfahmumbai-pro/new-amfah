@@ -738,13 +738,14 @@ export default function IndustrialDehumidifierCatalog({ initialProducts, default
                       { param: "Controllable Humidity Range", val1: "RH 30% ~ 95%", val2: "RH 30% ~ 95%", val3: "RH 30% ~ 95%" },
                       { param: "Adjustable Humidity Range", val1: "RH 5% ~ 95%", val2: "RH 5% ~ 95%", val3: "RH 5% ~ 95%" },
                       { param: "Air Volume", val1: "250 m³/h", val2: "350 m³/h", val3: "600 m³/h" },
-                      { param: "Noise Level", val1: "35 dB(A)", val2: "35 dB(A)", val3: "35 dB(A)" },
+                      { param: "Noise Level", val1: "35 dB(A)", val2: "35 dB(A)", val3: "56 dB(A)" },
                       { param: "Refrigerant", val1: "R134A", val2: "R134A", val3: "R410A" },
                       { param: "Diameter of Drainage Pipe", val1: "16 mm", val2: "16 mm", val3: "16 mm" },
                       { param: "3m Floor Height Applying Area", val1: "30 m²", val2: "50 m²", val3: "80 m²" },
                       { param: "Applying Volume", val1: "90 m³", val2: "150 m³", val3: "240 m³" },
                       { param: "Unit Size (W x D x H)", val1: "642 x 336 x 200 mm", val2: "642 x 336 x 200 mm", val3: "900 x 502 x 354 mm" },
                       { param: "Net Weight", val1: "20 kg", val2: "20 kg", val3: "30 kg" },
+                      { param: "Warranty", val1: "1 yr Warranty + 2 yrs Compressor", val2: "1 yr Warranty + 2 yrs Compressor", val3: "1 yr Warranty + 2 yrs Compressor" },
                       {
                         param: "Product Brochure",
                         val1: (

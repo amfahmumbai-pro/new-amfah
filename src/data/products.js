@@ -194,32 +194,20 @@ export const products = [
       "Small Fashion Boutiques"
     ],
     specifications: {
-      "Brand": "AMFAH Olimpia Splendid",
-      "Model Name": "Aquaria Slim 10P",
-      "Coverage Area": "Up to 200 SQFT",
-      "Dehumidification Capacity": "10 Litres / 24 Hours",
-      "Power Consumption": "280 Watts",
-      "Nominal Electric Current": "1.4 A",
-      "Water Tank Capacity": "2.0 Liters",
-      "Airflow Rate (Max)": "120 m³/h",
-      "Noise Level": "42 dB(A)",
-      "Dimensions (W x H x D)": "276 x 500 x 185 mm",
-      "Gift Box Dimensions": "315 x 555 x 215 mm",
-      "Unit Weight (Without Packing)": "9.5 kg",
-      "Unit Weight (With Packing)": "10.4 kg",
+      "Model No": "AQUARIA SLIM 10 P",
+      "Coverage Area": "200 Sq. Ft.",
+      "Dehumidification Capacity": "10 L/day",
+      "Water Tank Capacity": "2 Litres",
+      "Air volume (max)": "120 m³/h",
+      "Compressor": "Rotary",
+      "Material (Body)": "ABS",
+      "Fan Speed": "1",
+      "Product Dimensions (W x H x D)": "10.87 × 19.69 × 7.28 inches.",
+      "Weight": "9.5 kg",
+      "Noise Level db(A)": "42",
       "Refrigerant Gas": "R290",
-      "Refrigerant Gas Charge": "0.045 kg",
-      "GWP (Global Warming Potential)": "3",
-      "Power Supply": "220-240 V - 1 Phase - 50 Hz",
-      "Protection Level": "IP 20",
-      "Fan Speeds": "1 Speed",
-      "Conformity Mark": "CE",
-      "Continuous Operation": "Yes (with Hose Option)",
-      "Indoor Humidity Visualizer": "Yes",
-      "Indoor Temperature Visualizer": "Yes",
-      "Full Tank Alarm": "Yes",
-      "Timer": "Yes",
-      "Defrosting Device": "Yes"
+      "Power Supply": "220-240 V / 50 Hz",
+      "Warranty": "1 yr Warranty + 2 yrs Compressor"
     },
     image: "/products/dehumidifier.png"
   },
@@ -560,7 +548,7 @@ export const products = [
       "Indoor Pools & Spas"
     ],
     specifications: {
-      "Model Name": "AMF-GDHD-26L",
+      "Model Name": "AMF GDHD 26L",
       "Coverage Area": "30 m² (Floor) / 90 m³ (Volume)",
       "Dehumidifying Capacity": "26 L/Day (at 30°C, 80% RH)",
       "Power Supply": "220V~/50Hz/1Ph",
@@ -574,7 +562,8 @@ export const products = [
       "3m Floor Height Applying Area": "30 m²",
       "Applying Volume": "90 m³",
       "Dimensions (W x D x H)": "642 x 336 x 200 mm",
-      "Net Weight": "20 kg"
+      "Weight": "20 kg",
+      "Warranty": "1 yr Warranty + 2 yrs Compressor"
     },
     image: "/products/dehumidifier.png"
   },
@@ -1101,7 +1090,7 @@ export const products = [
       "Indoor Swimming Pool Decks"
     ],
     specifications: {
-      "Model Name": "AMF-GDHD-36L",
+      "Model Name": "AMF GDHD 36L",
       "Coverage Area": "50 m² (Floor) / 150 m³ (Volume)",
       "Dehumidifying Capacity": "36 L/Day (at 30°C, 80% RH)",
       "Power Supply": "220V~/50Hz/1Ph",
@@ -1115,7 +1104,8 @@ export const products = [
       "3m Floor Height Applying Area": "50 m²",
       "Applying Volume": "150 m³",
       "Dimensions (W x D x H)": "642 x 336 x 200 mm",
-      "Net Weight": "20 kg"
+      "Net Weight": "20 kg",
+      "Warranty": "1 yr Warranty + 2 yrs Compressor"
     },
     image: "/products/dehumidifier.png"
   },
@@ -1437,7 +1427,7 @@ export const products = [
     extraction: "56 Liters / Day",
     airflow: "600 m³/h",
     coverage: "80 m² (Floor) / 240 m³ (Volume)",
-    tech: "High-capacity ceiling-suspended unit with R410A eco-friendly refrigerant, centrifugal blower, industrial-grade humidity sensor, quiet operation at 35 dB.",
+    tech: "High-capacity ceiling-suspended unit with R410A eco-friendly refrigerant, centrifugal blower, industrial-grade humidity sensor, quiet operation at 56 dB.",
     features: [
       "Ceiling Mounted Space-Saving Design",
       "High Moisture Removal Efficiency",
@@ -1453,7 +1443,7 @@ export const products = [
       "Large Office & Conference Areas"
     ],
     specifications: {
-      "Model Name": "AMF-GDHD-56L",
+      "Model Name": "AMF GDHD 56L",
       "Coverage Area": "80 m² (Floor) / 240 m³ (Volume)",
       "Dehumidifying Capacity": "56 L/Day (at 30°C, 80% RH)",
       "Power Supply": "220V~/50Hz/1Ph",
@@ -1461,7 +1451,7 @@ export const products = [
       "Controllable Humidity Range": "RH 30% ~ 95%",
       "Adjustable Humidity Range": "RH 5% ~ 95%",
       "Air Volume": "600 m³/h",
-      "Noise Level": "35 dB(A)",
+      "Noise Level": "56 dB(A)",
       "Refrigerant": "R410A",
       "Diameter of Drainage Pipe": "16 mm",
       "3m Floor Height Applying Area": "80 m²",
