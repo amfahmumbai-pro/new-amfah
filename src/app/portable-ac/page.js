@@ -157,9 +157,6 @@ export default function PortableACPage() {
           {/* 2. Wellness/Comfort Benefits Grid */}
           <div className="pt-20 border-t border-brand-border/60 space-y-12">
             <div className="max-w-3xl mx-auto text-center space-y-3">
-              <span className="text-xs font-bold text-brand-blue uppercase tracking-widest font-display block">
-                Climate Engineering
-              </span>
               <h2 className="font-display font-bold text-2xl sm:text-3xl text-brand-navy">
                 Why Choose AMFAH Portable ACs?
               </h2>
