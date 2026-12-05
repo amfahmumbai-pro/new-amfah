@@ -417,9 +417,9 @@ export default function PortableACCatalog({ initialProducts }) {
 
       {/* Catalog Display */}
       {sortedProducts.length > 0 ? (
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-5">
+        <div className="flex flex-col gap-4 sm:gap-5 md:grid md:grid-cols-3 lg:grid-cols-4">
           {sortedProducts.map((prod) => (
-            <ProductCard key={prod.slug} product={prod} />
+            <ProductCard key={prod.slug} product={prod} mobileLayout="column" />
           ))}
         </div>
       ) : (

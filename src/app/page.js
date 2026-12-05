@@ -251,13 +251,13 @@ export default function Home() {
               </div>
             </ScrollReveal>
 
-            {/* 2. Air to Water */}
-            <ScrollReveal delay={0.15} className="group bg-white border border-brand-border rounded-2xl overflow-hidden hover:border-brand-blue/30 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col h-full">
+            {/* 5. Portable ACs */}
+            <ScrollReveal delay={0.3} className="group bg-white border border-brand-border rounded-2xl overflow-hidden hover:border-brand-blue/30 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col h-full">
               <div className="relative aspect-[4/3] w-full bg-brand-gray-light flex items-center justify-center p-6 border-b border-brand-border/60 overflow-hidden">
                 <div className="absolute inset-0 bg-[linear-gradient(to_right,#e2e8f0_1px,transparent_1px),linear-gradient(to_bottom,#e2e8f0_1px,transparent_1px)] bg-[size:1.5rem_1.5rem] opacity-15" />
                 <Image
-                  src="/products/air-to-water.png"
-                  alt="Air to Water Generation Equipment"
+                  src="/products/portable-ac.png"
+                  alt="Portable Air Conditioner"
                   fill
                   className="object-contain p-6 group-hover:scale-105 transition-transform duration-500 ease-out z-10"
                 />
@@ -265,19 +265,21 @@ export default function Home() {
               <div className="p-6 md:p-8 flex flex-col flex-grow">
                 <div className="mb-6 space-y-2">
                   <h3 className="font-display font-bold text-xl text-brand-navy group-hover:text-brand-blue transition-colors duration-300">
-                    Air to Water
+                    Portable AC&apos;s
                   </h3>
                   <p className="text-xs text-brand-gray-medium leading-relaxed">
-                    Innovative generators harvesting pure drinking water directly from the air.
+                    Energy-efficient mobile cooling systems for instant temperature control.
                   </p>
                 </div>
                 <div className="mt-auto">
-                  <Button href="/air-to-water" variant="outline" size="sm" className="w-full text-brand-accent border-brand-border hover:border-brand-accent/40 hover:bg-brand-accent/5 text-sm font-semibold py-2.5 group" icon={ArrowRight}>
+                  <Button href="/portable-ac" variant="outline" size="sm" className="w-full text-brand-accent border-brand-border hover:border-brand-accent/40 hover:bg-brand-accent/5 text-sm font-semibold py-2.5 group" icon={ArrowRight}>
                     View all products
                   </Button>
                 </div>
               </div>
             </ScrollReveal>
+
+
 
             {/* 3. Humidifiers */}
             <ScrollReveal delay={0.2} className="group bg-white border border-brand-border rounded-2xl overflow-hidden hover:border-brand-blue/30 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col h-full">
@@ -335,13 +337,13 @@ export default function Home() {
               </div>
             </ScrollReveal>
 
-            {/* 5. Portable ACs */}
-            <ScrollReveal delay={0.3} className="group bg-white border border-brand-border rounded-2xl overflow-hidden hover:border-brand-blue/30 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col h-full">
+            {/* 2. Air to Water */}
+            <ScrollReveal delay={0.15} className="group bg-white border border-brand-border rounded-2xl overflow-hidden hover:border-brand-blue/30 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col h-full">
               <div className="relative aspect-[4/3] w-full bg-brand-gray-light flex items-center justify-center p-6 border-b border-brand-border/60 overflow-hidden">
                 <div className="absolute inset-0 bg-[linear-gradient(to_right,#e2e8f0_1px,transparent_1px),linear-gradient(to_bottom,#e2e8f0_1px,transparent_1px)] bg-[size:1.5rem_1.5rem] opacity-15" />
                 <Image
-                  src="/products/portable-ac.png"
-                  alt="Portable Air Conditioner"
+                  src="/products/air-to-water.png"
+                  alt="Air to Water Generation Equipment"
                   fill
                   className="object-contain p-6 group-hover:scale-105 transition-transform duration-500 ease-out z-10"
                 />
@@ -349,21 +351,21 @@ export default function Home() {
               <div className="p-6 md:p-8 flex flex-col flex-grow">
                 <div className="mb-6 space-y-2">
                   <h3 className="font-display font-bold text-xl text-brand-navy group-hover:text-brand-blue transition-colors duration-300">
-                    Portable AC&apos;s
+                    Air to Water
                   </h3>
                   <p className="text-xs text-brand-gray-medium leading-relaxed">
-                    Energy-efficient mobile cooling systems for instant temperature control.
+                    Innovative generators harvesting pure drinking water directly from the air.
                   </p>
                 </div>
                 <div className="mt-auto">
-                  <Button href="/products" variant="outline" size="sm" className="w-full text-brand-accent border-brand-border hover:border-brand-accent/40 hover:bg-brand-accent/5 text-sm font-semibold py-2.5 group" icon={ArrowRight}>
+                  <Button href="/air-to-water" variant="outline" size="sm" className="w-full text-brand-accent border-brand-border hover:border-brand-accent/40 hover:bg-brand-accent/5 text-sm font-semibold py-2.5 group" icon={ArrowRight}>
                     View all products
                   </Button>
                 </div>
               </div>
             </ScrollReveal>
 
-            {/* 5. Portable ACs */}
+            {/* 6. Ceiling Dehumidifier */}
             <ScrollReveal delay={0.3} className="group bg-white border border-brand-border rounded-2xl overflow-hidden hover:border-brand-blue/30 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col h-full">
               <div className="relative aspect-[4/3] w-full bg-brand-gray-light flex items-center justify-center p-6 border-b border-brand-border/60 overflow-hidden">
                 <div className="absolute inset-0 bg-[linear-gradient(to_right,#e2e8f0_1px,transparent_1px),linear-gradient(to_bottom,#e2e8f0_1px,transparent_1px)] bg-[size:1.5rem_1.5rem] opacity-15" />
