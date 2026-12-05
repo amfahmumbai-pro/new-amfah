@@ -63,7 +63,7 @@ export const products = [
       "Packing Dimensions (WxDxH)": "480 x 600 x 845 mm",
       "Warranty": "1 yr Warranty + 2 yr compressor warranty"
     },
-    image: "/products/AMF-pdac-18HC(1).png"
+    image: "/products/AMF-pdac-18(1).png"
   },
   {
     slug: "amf-pdac18",

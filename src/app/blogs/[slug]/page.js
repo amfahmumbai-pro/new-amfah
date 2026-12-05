@@ -6,7 +6,9 @@ import ScrollReveal from "@/components/animations/ScrollReveal";
 import Button from "@/components/ui/Button";
 import { blogs } from "@/data/blogs";
 import ScrollProgress from "./ScrollProgress";
+import { products } from "@/data/products";
 import BlogCard from "@/components/cards/BlogCard";
+import ProductCard from "@/components/cards/ProductCard";
 
 // Generate dynamic metadata for B2B/B2C SEO value
 export async function generateMetadata({ params }) {
@@ -297,6 +299,12 @@ export default async function BlogDetailPage({ params }) {
       .map(item => item.b);
   }
 
+  const recommendedProductsList = Array.isArray(blog.recommendedProducts)
+    ? blog.recommendedProducts
+        .map((prodSlug) => products.find((p) => p.slug === prodSlug))
+        .filter(Boolean)
+    : [];
+
   return (
     <div className="flex flex-col bg-white min-h-screen font-sans">
       {/* Dynamic Article JSON-LD Injection */}
@@ -381,6 +389,31 @@ export default async function BlogDetailPage({ params }) {
             />
           </ScrollReveal>
         </section>
+
+        {/* Recommended Product(s) Section */}
+        {recommendedProductsList.length > 0 && (
+          <section className="max-w-7xl mx-auto px-6 md:px-8 pt-10 pb-2">
+            <h2 className="font-display font-bold text-2xl sm:text-3xl text-brand-navy mb-6 tracking-tight">
+              {recommendedProductsList.length === 1 ? "Recommended Product" : "Recommended Products"}
+            </h2>
+            <div
+              className={
+                recommendedProductsList.length === 1
+                  ? "flex justify-start"
+                  : "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+              }
+            >
+              {recommendedProductsList.map((prod) => (
+                <div
+                  key={prod.slug}
+                  className={recommendedProductsList.length === 1 ? "w-full max-w-[280px] sm:max-w-[320px]" : "w-full"}
+                >
+                  <ProductCard product={prod} />
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Suggested Reading - 3-Column Grid */}
         {relatedBlogs.length > 0 && (
