@@ -13,7 +13,7 @@ export const defaultProductImages = {
   "seccoprof-30p": ["/products/seccoprof-30-40p.png", "/products/seccoprof-30p(4).png", "/products/seccoprof-30-40p (2).png", "/products/seccoprof-30-40p (3).png"],
   "seccoprof-40p": ["/products/seccoprof-40.png", "/products/seccoprof-30p(4).png", "/products/seccoprof-30-40p (2).png", "/products/seccoprof-30-40p (3).png"],
   "amf-18dm": ["/products/amf-18dm.png", "/products/amf-18dm (2).png", "/products/amf-18dm (3).png", "/products/amf-18dm (4).png"],
-  // "amf-30dm": ["/products/amf-30dm1.png", "/products/amf-30dm2.png", "/products/amf-30dm3.png"],
+  "amf-30dmgm": ["/products/AMF-30DMGM.png", "/products/AMF-30DMGM2.png", "/products/AMF-30DMGM3.webp", "/products/AMF-30DMGM4.png"],
   "amf-aqua-50": ["/products/amf-aqua-50.png", "/products/amf-aqua-50 (2).png", "/products/amf-aqua-50.jpeg"],
   "amf-20pd": ["/products/amf-20pd.png", "/products/amf-20pd (2).png", "/products/amf-20pd (3).png"],
   "amf-25pd": ["/products/amf-25pd.png", "/products/amf-25pd.jpeg", "/products/amf-25pd (2).jpeg", "/products/amf-25pd (3).jpeg"],

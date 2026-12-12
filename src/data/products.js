@@ -659,6 +659,54 @@ export const products = [
     image: "/products/amf-25pd.png"
   },
   {
+    slug: "amf-30dmgm",
+    brochure: "/pdf/AMF-30DMGM.pdf",
+    name: "AMFAH AMF-30DMGM",
+    category: "Home & Retail Dehumidifier",
+    categoryId: "residential",
+    subtitle: "Portable Dehumidifier (30 L/D) With Air Purification",
+    extraction: "30 Liters / Day",
+    airflow: "200 m³/h",
+    coverage: "Up to 300 Sq feet",
+    tech: "INDIA'S ONLY BRAND HAVING PATENT LICENCE FOR AIR QUALITY AND HUMIDITY SOLUTIONS. Protects you and your valuables with high-capacity 30L/day dehumidification, quiet energy-efficient operation at ≤ 45 dB, anti-bacterial A++ air filtration, automatic defrosting, continuous drainage, a 1 to 24 hour timer, and 3 operating modes (Dry Clothes, Hum Set, and Automatic).",
+    features: [
+      "High Capacity 30L/Day Dehumidification",
+      "Continuous Drainage",
+      "Silent & Energy Efficient Operation (Operating at ≤ 45 dB)",
+      "Air Purification / Anti-Bacterial A++ Filter",
+      "1 to 24 Hours Timer",
+      "Automatic Defrosting",
+      "3 Modes: Dry Clothes / Hum Set / Automatic",
+      "Coverage Area: 300 Sq. Ft. | Water Tank Capacity: 6 Litre"
+    ],
+    applications: [
+      "Bedrooms, Living Spaces & Basements",
+      "Dressing Rooms, Wardrobes & Boutiques",
+      "Health Care Facilities, Hospitals & Clinics",
+      "Libraries, Archives & Testing Laboratories"
+    ],
+    specifications: {
+      "Model Name": "AMF-30DMGM",
+      "Dehumidifying Capacity": "30 L/D",
+      "Water Tank Capacity": "6 Litre",
+      "Coverage Area": "300 Sq. Ft.",
+      "Material (Body)": "ABS",
+      "Compressor": "Rotary",
+      "Refrigerant": "R134 A",
+      "Noise Level": "≤ 45 dB (A)",
+      "Air Volume": "200 m³/h",
+      "Voltage": "220-240 V~",
+      "Rated Power": "340W (27°C 60%)",
+      "Frequency": "50-60 Hz",
+      "Input Current": "1.6A (27°C 60%)",
+      "Weight": "12 Kg",
+      "Dimensions (W x D x H)": "405 x 295 x 620 mm",
+      "Warranty": "1 Year + 2 Year Compressor"
+    },
+    lastModified: "2026-12-12",
+    image: "/products/AMF-30DMGM.png"
+  },
+  {
     slug: "amf-350-ap",
     brochure: "/pdf/AMF-350AP.pdf",
     name: "AMFAH AMF-350-AP",

@@ -146,7 +146,7 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="min-h-full flex flex-col bg-white text-brand-gray-dark font-sans">
-        {/* Google Analytics (gtag.js) */}
+        {/* Google tag (gtag.js) - Analytics & Google Ads */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-WSGCYSLD4L"
           strategy="afterInteractive"
@@ -157,6 +157,8 @@ export default function RootLayout({ children }) {
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'G-WSGCYSLD4L');
+            gtag('config', 'GT-KF6XVJ3W');
+            gtag('config', 'AW-16609617233');
           `}
         </Script>
 
