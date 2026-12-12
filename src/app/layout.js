@@ -157,6 +157,7 @@ export default function RootLayout({ children }) {
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'G-WSGCYSLD4L');
+            gtag('config', 'G-Y4GPELZ0L7');
             gtag('config', 'GT-KF6XVJ3W');
             gtag('config', 'AW-16609617233');
           `}
